@@ -18,7 +18,7 @@ export type Pack = {
 
 const packs: Pack[] = [
   {
-    id: "limpieza",
+    id: "bypass",
     name: "Bypass Cleaner kernel",
     price: "$129 MXN",
     features: [
@@ -81,24 +81,24 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
               <Badge variant="default" className="bg-yellow-500 text-black font-black px-3 py-1 shadow-lg shadow-yellow-500/20">VIP</Badge>
             </div>
           )}
-          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20 text-xs">
+          <div className="absolute top-0 right-0 bg-primary text-black font-black px-4 py-1.5 rounded-bl-xl shadow-lg z-20 text-[10px]">
             {pack.price}
           </div>
           
-          <CardHeader className="pt-14 pb-4 relative z-10">
-            <CardTitle className="text-xl text-primary font-black tracking-tighter uppercase font-headline">
+          <CardHeader className="pt-14 pb-4 relative z-10 px-6">
+            <CardTitle className="text-lg text-primary font-black tracking-tighter uppercase font-headline">
               {pack.name}
             </CardTitle>
           </CardHeader>
           
-          <CardContent className="space-y-4 relative z-10 flex-1">
+          <CardContent className="space-y-4 relative z-10 flex-1 px-6">
             <ul className="space-y-3">
               {pack.features.map((feature, idx) => (
                 <li key={idx} className="flex items-center gap-3">
                   <div className="bg-primary/10 p-1.5 rounded-lg shrink-0">
                     {feature.icon}
                   </div>
-                  <span className="text-gray-300 font-medium text-sm">{feature.text}</span>
+                  <span className="text-gray-300 font-medium text-xs">{feature.text}</span>
                 </li>
               ))}
             </ul>
@@ -107,7 +107,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
           <CardFooter className="pt-4 pb-6 px-6 relative z-10">
             <Button 
               onClick={() => onSelect(pack)}
-              className={`w-full h-11 text-xs font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
+              className={`w-full h-10 text-[10px] font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
                 pack.isVIP 
                 ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/10' 
                 : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/10'
@@ -115,7 +115,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
             >
               <span className="relative z-10 flex items-center gap-2">
                 COMPRAR AHORA
-                <ShieldCheck className="w-4 h-4 group-hover/btn:rotate-12 transition-transform" />
+                <ShieldCheck className="w-3.5 h-3.5 group-hover/btn:rotate-12 transition-transform" />
               </span>
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-xl" />
             </Button>
@@ -123,7 +123,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
 
           {/* Pattern decorativo sutil */}
           <div className="absolute -bottom-4 -right-4 opacity-[0.02] pointer-events-none transform rotate-12">
-            <ShieldCheck className="w-40 h-40 text-white" />
+            <ShieldCheck className="w-32 h-32 text-white" />
           </div>
         </Card>
       ))}
