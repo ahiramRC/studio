@@ -1,7 +1,6 @@
-
 "use client";
 
-import { Banknote, TrendingUp, Wrench, Car, Unlock, ShieldCheck } from "lucide-react";
+import { Banknote, TrendingUp, Wrench, Car, Unlock, ShieldCheck, Cpu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -25,6 +24,7 @@ const packs: Pack[] = [
     features: [
       { icon: <ShieldCheck className="w-5 h-5 text-primary" />, text: "Retirar reportes" },
       { icon: <ShieldCheck className="w-5 h-5 text-primary" />, text: "Ingresos sospechosos" },
+      { icon: <Cpu className="w-5 h-5 text-primary" />, text: ".exe sencillo y eficaz" },
     ],
   },
   {
@@ -107,7 +107,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
           <CardFooter className="pt-4 pb-6 px-6 relative z-10">
             <Button 
               onClick={() => onSelect(pack)}
-              className={`w-full h-12 text-sm font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
+              className={`w-full h-11 text-xs font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
                 pack.isVIP 
                 ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/10' 
                 : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/10'
@@ -115,7 +115,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
             >
               <span className="relative z-10 flex items-center gap-2">
                 COMPRAR AHORA
-                <ShieldCheck className="w-5 h-5 group-hover/btn:rotate-12 transition-transform" />
+                <ShieldCheck className="w-4 h-4 group-hover/btn:rotate-12 transition-transform" />
               </span>
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-xl" />
             </Button>

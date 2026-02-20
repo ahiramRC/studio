@@ -1,4 +1,3 @@
-
 'use server';
 /**
  * @fileOverview An AI chat assistant that provides preliminary customer support for Root Cheats GTA V PC cheat packs.
@@ -41,7 +40,7 @@ const assistantPrompt = ai.definePrompt({
 Your role is to answer user questions about the products, their features, compatibility, and the general purchasing process.
 
 Here are the available packs and services:
-- **Limpieza de mods de cpu**: Price: $129 MXN. Includes: Removal of reports or suspicious income flags (retirar reportes o ingresos sospechosos).
+- **Limpieza de mods de cpu**: Price: $129 MXN. Includes: Removal of reports or suspicious income flags (retirar reportes o ingresos sospechosos). It is a simple and effective .exe file (.exe sencillo y eficaz).
 - **Pack Básico**: Price: $180 MXN. Includes: 10 million GTA$, 50 levels, 2 modified cars.
 - **Pack Avanzado**: Price: $240 MXN. Includes: 25 million GTA$, level increase (substantial amount), 4 cars of choice.
 - **Pack VIP**: Price: $820 MXN. Includes: 50 million GTA$, 650 levels, everything unlocked.
