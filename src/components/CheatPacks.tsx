@@ -61,10 +61,10 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
       {packs.map((pack) => (
         <Card 
           key={pack.id} 
-          className={`card-gradient relative overflow-hidden transition-all duration-500 hover:-translate-y-3 group/card ${
+          className={`card-gradient relative overflow-hidden transition-all duration-500 hover:-translate-y-2 group/card border-none flex flex-col ${
             pack.isVIP 
-              ? 'border-primary/50 shadow-[0_0_30px_rgba(60,179,113,0.1)]' 
-              : 'border-border/50'
+              ? 'ring-1 ring-primary/30 shadow-[0_0_40px_rgba(60,179,113,0.1)]' 
+              : 'ring-1 ring-white/5'
           }`}
         >
           {pack.isVIP && (
@@ -72,49 +72,49 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
               <Badge variant="default" className="bg-yellow-500 text-black font-black px-3 py-1 shadow-lg shadow-yellow-500/20">VIP</Badge>
             </div>
           )}
-          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20">
+          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20 text-sm">
             {pack.price}
           </div>
           
-          <CardHeader className="pt-14 relative z-10">
-            <CardTitle className="text-3xl text-primary font-black tracking-tighter uppercase font-headline">
+          <CardHeader className="pt-14 pb-4 relative z-10">
+            <CardTitle className="text-2xl text-primary font-black tracking-tighter uppercase font-headline">
               {pack.name}
             </CardTitle>
           </CardHeader>
           
-          <CardContent className="space-y-4 relative z-10">
-            <ul className="space-y-4">
+          <CardContent className="space-y-4 relative z-10 flex-1">
+            <ul className="space-y-3">
               {pack.features.map((feature, idx) => (
                 <li key={idx} className="flex items-center gap-3">
-                  <div className="bg-primary/10 p-1.5 rounded-lg">
+                  <div className="bg-primary/10 p-1.5 rounded-lg shrink-0">
                     {feature.icon}
                   </div>
-                  <span className="text-gray-300 font-semibold text-sm">{feature.text}</span>
+                  <span className="text-gray-300 font-medium text-sm">{feature.text}</span>
                 </li>
               ))}
             </ul>
           </CardContent>
           
-          <CardFooter className="pt-8 relative z-10">
+          <CardFooter className="pt-4 pb-6 px-6 relative z-10">
             <Button 
               onClick={() => onSelect(pack)}
-              className={`w-full py-8 text-xl font-black transition-all duration-300 group/btn rounded-2xl border-none shadow-xl ${
+              className={`w-full h-14 text-base font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
                 pack.isVIP 
-                ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/20' 
-                : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/20'
-              } hover:scale-[1.03] active:scale-[0.97]`}
+                ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/10' 
+                : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/10'
+              } hover:scale-[1.02] active:scale-[0.98]`}
             >
               <span className="relative z-10 flex items-center gap-2">
                 COMPRAR AHORA
-                <ShieldCheck className="w-6 h-6 group-hover/btn:rotate-12 transition-transform" />
+                <ShieldCheck className="w-5 h-5 group-hover/btn:rotate-12 transition-transform" />
               </span>
-              <div className="absolute inset-0 bg-white/20 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-2xl" />
+              <div className="absolute inset-0 bg-white/10 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-xl" />
             </Button>
           </CardFooter>
 
-          {/* Background pattern for visual interest */}
-          <div className="absolute bottom-0 right-0 opacity-[0.03] pointer-events-none transform translate-x-1/4 translate-y-1/4">
-            <ShieldCheck className="w-48 h-48 text-white" />
+          {/* Pattern decorativo sutil */}
+          <div className="absolute -bottom-4 -right-4 opacity-[0.02] pointer-events-none transform rotate-12">
+            <ShieldCheck className="w-40 h-40 text-white" />
           </div>
         </Card>
       ))}
