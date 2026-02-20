@@ -61,38 +61,61 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
       {packs.map((pack) => (
         <Card 
           key={pack.id} 
-          className={`card-gradient relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(60,179,113,0.15)] ${pack.isVIP ? 'border-primary/50' : 'border-border/50'}`}
+          className={`card-gradient relative overflow-hidden transition-all duration-500 hover:-translate-y-3 group/card ${
+            pack.isVIP 
+              ? 'border-primary/50 shadow-[0_0_30px_rgba(60,179,113,0.1)]' 
+              : 'border-border/50'
+          }`}
         >
           {pack.isVIP && (
-            <div className="absolute top-4 left-4">
-              <Badge variant="default" className="bg-yellow-500 text-black font-bold px-3">VIP</Badge>
+            <div className="absolute top-4 left-4 z-20">
+              <Badge variant="default" className="bg-yellow-500 text-black font-black px-3 py-1 shadow-lg shadow-yellow-500/20">VIP</Badge>
             </div>
           )}
-          <div className="absolute top-0 right-0 bg-primary text-black font-bold px-4 py-1.5 rounded-bl-xl">
+          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20">
             {pack.price}
           </div>
-          <CardHeader className="pt-12">
-            <CardTitle className="text-2xl text-primary font-bold">{pack.name}</CardTitle>
+          
+          <CardHeader className="pt-14 relative z-10">
+            <CardTitle className="text-3xl text-primary font-black tracking-tighter uppercase font-headline">
+              {pack.name}
+            </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4">
+          
+          <CardContent className="space-y-4 relative z-10">
             <ul className="space-y-4">
               {pack.features.map((feature, idx) => (
                 <li key={idx} className="flex items-center gap-3">
-                  {feature.icon}
-                  <span className="text-gray-300 font-medium">{feature.text}</span>
+                  <div className="bg-primary/10 p-1.5 rounded-lg">
+                    {feature.icon}
+                  </div>
+                  <span className="text-gray-300 font-semibold text-sm">{feature.text}</span>
                 </li>
               ))}
             </ul>
           </CardContent>
-          <CardFooter className="pt-6">
+          
+          <CardFooter className="pt-8 relative z-10">
             <Button 
               onClick={() => onSelect(pack)}
-              className="w-full py-6 text-lg font-bold transition-all duration-300 group"
+              className={`w-full py-8 text-xl font-black transition-all duration-300 group/btn rounded-2xl border-none shadow-xl ${
+                pack.isVIP 
+                ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/20' 
+                : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/20'
+              } hover:scale-[1.03] active:scale-[0.97]`}
             >
-              COMPRAR AHORA
-              <ShieldCheck className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
+              <span className="relative z-10 flex items-center gap-2">
+                COMPRAR AHORA
+                <ShieldCheck className="w-6 h-6 group-hover/btn:rotate-12 transition-transform" />
+              </span>
+              <div className="absolute inset-0 bg-white/20 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-2xl" />
             </Button>
           </CardFooter>
+
+          {/* Background pattern for visual interest */}
+          <div className="absolute bottom-0 right-0 opacity-[0.03] pointer-events-none transform translate-x-1/4 translate-y-1/4">
+            <ShieldCheck className="w-48 h-48 text-white" />
+          </div>
         </Card>
       ))}
     </div>
