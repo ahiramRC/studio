@@ -1,41 +1,40 @@
 
 # Root Cheats - GTA V PC Store
 
-Esta es una aplicación de Next.js optimizada para la venta de packs de GTA V.
+Esta es una aplicación profesional de Next.js optimizada para la venta de packs de GTA V.
 
-## 🚀 Cómo publicar tu página GRATIS (Sin RFC/Tarjeta)
+## 🚀 Cómo publicar tu página (Método Fácil para GitHub)
 
-La mejor opción es usar **Vercel**, la plataforma oficial de Next.js.
+Si no tienes RFC o tarjeta de crédito, sigue estos pasos:
 
-### 1. ¿Qué archivos subir a GitHub?
-Debes subir todos los archivos de la carpeta raíz de tu proyecto:
-- `src/` (Toda la carpeta con tu código, componentes e IA)
-- `package.json` (Las dependencias del proyecto)
-- `next.config.ts` (Configuración de Next.js)
-- `tailwind.config.ts` (Configuración de estilos)
-- `tsconfig.json` (Configuración de TypeScript)
-- `components.json` (Configuración de ShadCN UI)
-- `apphosting.yaml` (Configuración de despliegue)
+### 1. Preparar tus archivos
+Debes subir estos archivos/carpetas a tu repositorio:
+- `src/` (Tu código principal)
+- `package.json` (Las piezas de tu app)
+- `next.config.ts`, `tailwind.config.ts`, `tsconfig.json`, `components.json` (Configuraciones)
+- `apphosting.yaml`
 
-*Nota: El archivo `.env` NO se sube a GitHub por seguridad.*
+*Nota: El archivo `.env` NO se sube a GitHub.*
 
-### 2. Pasos para el Despliegue:
-1. **Crea un repositorio en GitHub**: Ponle un nombre como `root-cheats-store`.
-2. **Sube los archivos**: Puedes usar la terminal o simplemente arrastrar los archivos a la web de GitHub.
-3. **Conecta con Vercel**:
-   - Ve a [vercel.com](https://vercel.com/) e inicia sesión con GitHub.
-   - Dale a **"Add New" > "Project"**.
-   - Selecciona tu repositorio.
-4. **Configura la IA**:
-   - En la sección **Environment Variables**, agrega:
-     - Key: `GOOGLE_GENAI_API_KEY`
-     - Value: (Tu clave de [Google AI Studio](https://aistudio.google.com/))
-5. **¡Listo!**: Haz clic en **Deploy**. Tendrás tu link (ej: `root-cheats.vercel.app`) en un par de minutos.
+### 2. Subir a GitHub (Arrastrar y Soltar)
+1. Ve a [GitHub](https://github.com/) y crea un repositorio nuevo llamado `root-cheats`.
+2. En la pantalla principal, busca el texto que dice **"uploading an existing file"**.
+3. Selecciona todos los archivos de tu carpeta local y **arrástralos** a la ventana de GitHub.
+4. Espera a que carguen y dale al botón verde **"Commit changes"**.
 
-## Características:
+### 3. Conectar con Vercel
+1. Ve a [vercel.com](https://vercel.com/) e inicia sesión con GitHub.
+2. Dale a **"Add New" > "Project"**.
+3. Selecciona tu repositorio `root-cheats`.
+4. En **Environment Variables**, agrega:
+   - Key: `GOOGLE_GENAI_API_KEY`
+   - Value: (Tu clave de [Google AI Studio](https://aistudio.google.com/))
+5. Haz clic en **Deploy**.
+
+## Características del sitio:
 - **Bypass Cleaner kernel** integrado ($129 MXN).
 - **Asistente de IA** para soporte 24/7.
-- **Redirección a WhatsApp** para cierres de venta.
+- **Redirección a WhatsApp** (+52 612 305 0406) para ventas.
 - Diseño ultra-moderno y seguro.
 
 © 2026 Root Cheats.
