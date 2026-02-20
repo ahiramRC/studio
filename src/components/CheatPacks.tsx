@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Banknote, TrendingUp, Wrench, Car, Unlock, ShieldCheck, Cpu } from "lucide-react";
@@ -117,11 +118,9 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
                 COMPRAR AHORA
                 <ShieldCheck className="w-3.5 h-3.5 group-hover/btn:rotate-12 transition-transform" />
               </span>
-              <div className="absolute inset-0 bg-white/10 opacity-0 group-hover/btn:opacity-100 transition-opacity rounded-xl" />
             </Button>
           </CardFooter>
 
-          {/* Pattern decorativo sutil */}
           <div className="absolute -bottom-4 -right-4 opacity-[0.02] pointer-events-none transform rotate-12">
             <ShieldCheck className="w-32 h-32 text-white" />
           </div>

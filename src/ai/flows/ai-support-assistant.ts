@@ -1,10 +1,7 @@
+
 'use server';
 /**
  * @fileOverview An AI chat assistant that provides preliminary customer support for Root Cheats GTA V PC cheat packs.
- *
- * - aiSupportAssistant - A function that handles user questions about cheat packs.
- * - AiSupportAssistantInput - The input type for the aiSupportAssistant function.
- * - AiSupportAssistantOutput - The return type for the aiSupportAssistant function.
  */
 
 import {ai} from '@/ai/genkit';
