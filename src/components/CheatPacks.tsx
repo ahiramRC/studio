@@ -19,7 +19,7 @@ export type Pack = {
 const packs: Pack[] = [
   {
     id: "limpieza",
-    name: "Limpieza de mods de cpu",
+    name: "Bypass Cleaner kernel",
     price: "$129 MXN",
     features: [
       { icon: <ShieldCheck className="w-5 h-5 text-primary" />, text: "Retirar reportes" },
