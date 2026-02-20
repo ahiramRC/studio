@@ -3,28 +3,39 @@
 
 Esta es una aplicación de Next.js optimizada para la venta de packs de GTA V.
 
-## Cómo publicar tu página GRATIS (Sin RFC):
+## 🚀 Cómo publicar tu página GRATIS (Sin RFC/Tarjeta)
 
-Si no tienes RFC o tarjeta para Firebase, la mejor opción es **Vercel**:
+La mejor opción es usar **Vercel**, la plataforma oficial de Next.js.
 
-1. **Sube tu código a GitHub**:
-   - Crea un repositorio privado o público.
-   - Sube todos estos archivos.
-2. **Conecta con Vercel**:
-   - Ve a [vercel.com](https://vercel.com/) y regístrate con tu cuenta de GitHub.
-   - Haz clic en **"Add New" > "Project"**.
-   - Importa el repositorio que acabas de subir.
-3. **Configura la IA (Variable de Entorno)**:
-   - En la configuración del proyecto en Vercel, busca la sección **Environment Variables**.
-   - Agrega una variable llamada `GOOGLE_GENAI_API_KEY`.
-   - Pega tu clave de API de Google (la obtienes en [Google AI Studio](https://aistudio.google.com/)).
-4. **Despliega**:
-   - Haz clic en **Deploy**. ¡En 2 minutos tendrás una URL profesional tipo `tu-tienda.vercel.app`!
+### 1. ¿Qué archivos subir a GitHub?
+Debes subir todos los archivos de la carpeta raíz de tu proyecto:
+- `src/` (Toda la carpeta con tu código, componentes e IA)
+- `package.json` (Las dependencias del proyecto)
+- `next.config.ts` (Configuración de Next.js)
+- `tailwind.config.ts` (Configuración de estilos)
+- `tsconfig.json` (Configuración de TypeScript)
+- `components.json` (Configuración de ShadCN UI)
+- `apphosting.yaml` (Configuración de despliegue)
+
+*Nota: El archivo `.env` NO se sube a GitHub por seguridad.*
+
+### 2. Pasos para el Despliegue:
+1. **Crea un repositorio en GitHub**: Ponle un nombre como `root-cheats-store`.
+2. **Sube los archivos**: Puedes usar la terminal o simplemente arrastrar los archivos a la web de GitHub.
+3. **Conecta con Vercel**:
+   - Ve a [vercel.com](https://vercel.com/) e inicia sesión con GitHub.
+   - Dale a **"Add New" > "Project"**.
+   - Selecciona tu repositorio.
+4. **Configura la IA**:
+   - En la sección **Environment Variables**, agrega:
+     - Key: `GOOGLE_GENAI_API_KEY`
+     - Value: (Tu clave de [Google AI Studio](https://aistudio.google.com/))
+5. **¡Listo!**: Haz clic en **Deploy**. Tendrás tu link (ej: `root-cheats.vercel.app`) en un par de minutos.
 
 ## Características:
-- **Bypass Cleaner kernel** integrado.
+- **Bypass Cleaner kernel** integrado ($129 MXN).
 - **Asistente de IA** para soporte 24/7.
 - **Redirección a WhatsApp** para cierres de venta.
-- Diseño ultra-moderno con **Tailwind CSS** y **ShadCN UI**.
+- Diseño ultra-moderno y seguro.
 
 © 2026 Root Cheats.
