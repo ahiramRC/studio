@@ -19,6 +19,15 @@ export type Pack = {
 
 const packs: Pack[] = [
   {
+    id: "limpieza",
+    name: "Limpieza de mods de cpu",
+    price: "$129 MXN",
+    features: [
+      { icon: <ShieldCheck className="w-5 h-5 text-primary" />, text: "Retirar reportes" },
+      { icon: <ShieldCheck className="w-5 h-5 text-primary" />, text: "Ingresos sospechosos" },
+    ],
+  },
+  {
     id: "basico",
     name: "Pack Básico",
     price: "$180 MXN",
@@ -57,7 +66,7 @@ interface CheatPacksProps {
 
 export function CheatPacks({ onSelect }: CheatPacksProps) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 container mx-auto px-4">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 container mx-auto px-4">
       {packs.map((pack) => (
         <Card 
           key={pack.id} 
@@ -72,12 +81,12 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
               <Badge variant="default" className="bg-yellow-500 text-black font-black px-3 py-1 shadow-lg shadow-yellow-500/20">VIP</Badge>
             </div>
           )}
-          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20 text-sm">
+          <div className="absolute top-0 right-0 bg-primary text-black font-black px-5 py-2 rounded-bl-2xl shadow-lg z-20 text-xs">
             {pack.price}
           </div>
           
           <CardHeader className="pt-14 pb-4 relative z-10">
-            <CardTitle className="text-2xl text-primary font-black tracking-tighter uppercase font-headline">
+            <CardTitle className="text-xl text-primary font-black tracking-tighter uppercase font-headline">
               {pack.name}
             </CardTitle>
           </CardHeader>
@@ -98,7 +107,7 @@ export function CheatPacks({ onSelect }: CheatPacksProps) {
           <CardFooter className="pt-4 pb-6 px-6 relative z-10">
             <Button 
               onClick={() => onSelect(pack)}
-              className={`w-full h-14 text-base font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
+              className={`w-full h-12 text-sm font-black transition-all duration-300 group/btn rounded-xl border-none shadow-xl ${
                 pack.isVIP 
                 ? 'bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-yellow-500/10' 
                 : 'bg-gradient-to-r from-primary via-emerald-500 to-primary hover:from-emerald-400 hover:to-emerald-600 text-black shadow-primary/10'

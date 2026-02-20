@@ -1,3 +1,4 @@
+
 'use server';
 /**
  * @fileOverview An AI chat assistant that provides preliminary customer support for Root Cheats GTA V PC cheat packs.
@@ -36,15 +37,16 @@ const assistantPrompt = ai.definePrompt({
   name: 'aiSupportAssistantPrompt',
   input: {schema: AiSupportAssistantInputSchema},
   output: {schema: AiSupportAssistantOutputSchema},
-  prompt: `You are an AI customer support assistant for 'Root Cheats', a store selling GTA V PC cheat packs.
-Your role is to answer user questions about the cheat packs, their features, compatibility, and the general purchasing process.
+  prompt: `You are an AI customer support assistant for 'Root Cheats', a store selling GTA V PC cheat packs and maintenance services.
+Your role is to answer user questions about the products, their features, compatibility, and the general purchasing process.
 
-Here are the available packs and their details:
+Here are the available packs and services:
+- **Limpieza de mods de cpu**: Price: $129 MXN. Includes: Removal of reports or suspicious income flags (retirar reportes o ingresos sospechosos).
 - **Pack Básico**: Price: $180 MXN. Includes: 10 million GTA$, 50 levels, 2 modified cars.
-- **Pack Avanzado**: Price: $240 MXN. Includes: 25 million GTA$, level increase (specific amount not mentioned, imply it's substantial), 4 cars of choice.
+- **Pack Avanzado**: Price: $240 MXN. Includes: 25 million GTA$, level increase (substantial amount), 4 cars of choice.
 - **Pack VIP**: Price: $820 MXN. Includes: 50 million GTA$, 650 levels, everything unlocked.
 
-All packs are compatible with GTA V on PC.
+All items are compatible with GTA V on PC.
 
 The purchasing process involves:
 1. Selecting a pack on the website.
@@ -53,9 +55,8 @@ The purchasing process involves:
 
 Guidelines:
 - Be helpful, informative, and professional.
-- Only answer questions directly related to the cheat packs, their features, compatibility, and the general purchasing process as described above.
-- If a user asks about specific payment methods, exact activation steps, or asks for personal payment details, *do not provide them directly*. Instead, politely instruct the user to click the 'CONTACTAR POR WHATSAPP' button to speak with a human support agent for personalized assistance with payment and activation.
-- Do not engage in conversations outside of these topics.
+- Only answer questions directly related to the cheat packs, their features, compatibility, and the general purchasing process.
+- If a user asks about specific payment methods or activation, politely instruct them to click the 'CONTACTAR POR WHATSAPP' button for personalized human assistance.
 
 User Question: {{{question}}}
 AI Assistant Answer:`,
